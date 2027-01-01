@@ -152,7 +152,7 @@ async def main_async() -> int:
     # 1. Verify and load credentials (.secrets.enc DPAPI or .env fallback)
     try:
         secrets, cred_source = load_trading_secrets_with_source(DEFAULT_SECRETS_PATH)
-        logger.info("CREDENTIAL_SOURCE=%s", cred_source)
+        logger.info("Credential source resolved successfully")
         logger.info("Loaded trading credentials into secure memory successfully")
     except FileNotFoundError as exc:
         logger.error(
